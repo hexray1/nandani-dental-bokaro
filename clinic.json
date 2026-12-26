@@ -1,0 +1,251 @@
+{
+  "slug": "nandani-dental-bokaro",
+  "name": "Nandani Dental Clinic",
+  "short_name": "Nandani Dental",
+  "brand_mark": "N",
+  "tagline": "Cooperative Colony · Bokaro Steel City",
+  "city": "Bokaro Steel City",
+  "area": "Cooperative Colony",
+  "state": "Jharkhand",
+  "pincode": "827001",
+  "address": "Plot No. 165, Cooperative Colony, near Bank of India ATM, Bokaro Steel City, Jharkhand 827001",
+  "landmark": "Near Bank of India ATM, Cooperative Colony.",
+  "phone_display": "074885 72978",
+  "phone_tel": "+917488572978",
+  "whatsapp": null,
+  "email": null,
+  "rating": 4.9,
+  "review_count": 932,
+  "five_star_count": null,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Nandani+Dental+Clinic+Bokaro",
+  "maps_embed": null,
+  "site_url": "https://nandani-dental-bokaro.vercel.app",
+  "hours": [
+    {
+      "days": "Monday, Wednesday – Saturday",
+      "time": "9:00 AM – 2:00 PM, 5:00 – 8:30 PM"
+    },
+    {
+      "days": "Tuesday",
+      "time": "9:00 AM – 9:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "9:00 AM – 2:00 PM, 5:00 – 7:30 PM"
+    }
+  ],
+  "hours_summary": "Mon, Wed–Sat 9 AM–2 PM & 5–8:30 PM · Tue 9 AM–9 PM · Sun 9 AM–2 PM & 5–7:30 PM",
+  "open_hours": {
+    "0": [
+      [
+        9,
+        14
+      ],
+      [
+        17,
+        19.5
+      ]
+    ],
+    "1": [
+      [
+        9,
+        14
+      ],
+      [
+        17,
+        20.5
+      ]
+    ],
+    "2": [
+      [
+        9,
+        21
+      ]
+    ],
+    "3": [
+      [
+        9,
+        14
+      ],
+      [
+        17,
+        20.5
+      ]
+    ],
+    "4": [
+      [
+        9,
+        14
+      ],
+      [
+        17,
+        20.5
+      ]
+    ],
+    "5": [
+      [
+        9,
+        14
+      ],
+      [
+        17,
+        20.5
+      ]
+    ],
+    "6": [
+      [
+        9,
+        14
+      ],
+      [
+        17,
+        20.5
+      ]
+    ]
+  },
+  "doctor": {
+    "name": "Dr. Vijay Kumar Yadav",
+    "role": "Dental Surgeon",
+    "qualifications": "BDS, MDS",
+    "bio": [
+      "Dr. Vijay Kumar Yadav (BDS, MDS) leads Nandani Dental Clinic, Cooperative Colony, Bokaro Steel City, together with Dr. Madhu Kumari (BDS). Patients describe him as soft-spoken, knowledgeable and generous with time — explaining every step clearly before treatment.",
+      "The clinic brings together a specialist team including oral and maxillofacial radiology, oral surgery, prosthodontics, orthodontics and pedodontics for complete family care."
+    ],
+    "focus": [
+      "Root Canal Treatment",
+      "Oral Surgery",
+      "Prosthodontics",
+      "Kids Dentistry"
+    ]
+  },
+  "languages": [
+    "Hindi",
+    "English"
+  ],
+  "services_listed": [
+    "root-canal",
+    "braces-aligners",
+    "crowns-bridges",
+    "kids-dentistry",
+    "dentures",
+    "oral-surgery"
+  ],
+  "facilities": [
+    "Wheelchair-accessible entrance",
+    "Wheelchair-accessible car park",
+    "Nursing room",
+    "Appointments recommended"
+  ],
+  "consult_fee": null,
+  "accent": {
+    "accent": "#86198f",
+    "accent_d": "#6b1473",
+    "accent_soft": "#f7e6f8",
+    "ink": "#260a2b",
+    "ink_2": "#3a1240",
+    "glow": "rgba(134,25,143,.22)"
+  },
+  "images": {
+    "hero": "real-02.jpg",
+    "about": "real-01.jpg",
+    "doctor": "4269370.jpg",
+    "gallery": [
+      "real-02.jpg",
+      "real-03.jpg",
+      "real-01.jpg",
+      "6627562.jpg",
+      "3845189.jpg",
+      "6809650.jpg",
+      "4269693.jpg",
+      "3845625.jpg",
+      "6502306.jpg",
+      "7788364.jpg"
+    ]
+  },
+  "copy": {
+    "hero_lines": [
+      "Bokaro's trusted *family dental* care",
+      "Cooperative Colony, Steel City"
+    ],
+    "hero_sub": "Nandani Dental Clinic, Cooperative Colony — Dr. Vijay Kumar Yadav (BDS, MDS) and Dr. Madhu Kumari (BDS) with a specialist team for painless, patient-centred treatment for all ages.",
+    "why_intro": "Why Bokaro families choose Nandani",
+    "why_points": [
+      [
+        "Specialist team, one clinic",
+        "Oral radiology, oral surgery, prosthodontics, orthodontics and pedodontics under one roof."
+      ],
+      [
+        "Painless, explained treatment",
+        "Patients call extractions and RCT smooth, comforting and completely painless."
+      ],
+      [
+        "Time for every patient",
+        "Dr. Vijay gives enough time to each patient and explains in a way that is easy to understand."
+      ],
+      [
+        "Hygiene you can see",
+        "Review after review mentions a neat, clean, hygienic clinic and cooperative staff."
+      ]
+    ],
+    "about_intro": "A family dental clinic at the heart of Cooperative Colony",
+    "about_paras": [
+      "Nandani Dental Clinic at Plot No. 165, Cooperative Colony, near the Bank of India ATM, is one of Bokaro Steel City's most reviewed dental clinics, rated 4.9 from 932 patients on public listings.",
+      "Led by Dr. Vijay Kumar Yadav (BDS, MDS) and Dr. Madhu Kumari (BDS), the clinic combines advanced, pain-minimised treatment with a comfortable, friendly environment for patients of all ages."
+    ],
+    "doctor_intro": "Dr. Vijay Kumar Yadav is praised as a soft-spoken, skilled surgeon who explains every step and follows up after treatment.",
+    "journey_intro": "Comfortable, hygienic, pain-minimised care from first visit to final review.",
+    "reviews_intro": "Real experiences from Nandani Dental Clinic patients in Bokaro.",
+    "location_note": "Plot No. 165, Cooperative Colony, near Bank of India ATM, Bokaro Steel City 827001. Morning and evening sessions most days.",
+    "footer_about": "Nandani Dental Clinic, Cooperative Colony, Bokaro Steel City — specialist family dentistry by Dr. Vijay Kumar Yadav and Dr. Madhu Kumari.",
+    "cta_title": "Smile without fear, Bokaro",
+    "cta_sub": "Call Nandani Dental Clinic to book your painless, clearly explained treatment.",
+    "seo_title": "Nandani Dental Clinic, Cooperative Colony Bokaro | Dr. Vijay Kumar Yadav",
+    "seo_desc": "Nandani Dental Clinic, Cooperative Colony, Bokaro Steel City — Dr. Vijay Kumar Yadav (BDS, MDS) and Dr. Madhu Kumari (BDS). RCT, surgery, braces, kids dentistry. Call 074885 72978."
+  },
+  "reviews": [
+    {
+      "name": "Anonymous",
+      "stars": 5,
+      "treatment": "Tooth Extraction",
+      "text": "I had a smooth and comforting experience during my tooth extraction at Nandani clinic under Dr. Vijay Yadav. The doctor explained every step clearly and the procedure was painless."
+    },
+    {
+      "name": "Sanjeev",
+      "stars": 5,
+      "treatment": "Root Canal Treatment",
+      "text": "I had a smooth and comforting experience during my RCT at Nandani clinic by Dr. Vijay sir. He explained every step clearly, I felt relaxed, and the whole procedure was painless."
+    },
+    {
+      "name": "Neha Kumari",
+      "stars": 5,
+      "treatment": "Root Canal Treatment",
+      "text": "After some days my treatment completed and now I am able to eat anything from that teeth. Nandani Dental Clinic is the best dental clinic because doctor is too good."
+    }
+  ],
+  "faqs": [
+    [
+      "Where is Nandani Dental Clinic in Bokaro?",
+      "Plot No. 165, Cooperative Colony, near Bank of India ATM, Bokaro Steel City, Jharkhand 827001."
+    ],
+    [
+      "What are the timings?",
+      "Monday and Wednesday–Saturday 9 AM–2 PM and 5–8:30 PM; Tuesday 9 AM–9 PM; Sunday 9 AM–2 PM and 5–7:30 PM."
+    ],
+    [
+      "Who are the doctors?",
+      "Dr. Vijay Kumar Yadav (BDS, MDS) and Dr. Madhu Kumari (BDS), supported by specialists in oral surgery, prosthodontics, orthodontics, pedodontics and oral radiology."
+    ],
+    [
+      "Do you treat children?",
+      "Yes — pedodontics is part of the team, and parents recommend the clinic for children's treatment."
+    ],
+    [
+      "Is treatment painful?",
+      "Patients consistently describe extractions and root canal treatment here as smooth and painless, with every step explained."
+    ],
+    [
+      "How do I book and what does it cost?",
+      "Call 074885 72978 to book. Exact costs are confirmed after examination."
+    ]
+  ]
+}
